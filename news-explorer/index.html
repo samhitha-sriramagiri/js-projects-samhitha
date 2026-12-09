@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>News Explorer</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <input type="search" placeholder="Search for news" id="search-input">
+    </header>
+
+    <main>
+        <h1>Top stories for you</h1>
+        <div class="tag-container">
+
+            <button type="button" class="tag active" id="all">All</button>
+            <button type="button" class="tag" id="business">Business</button>
+            <button type="button" class="tag" id="entertainment">Entertainment</button>
+            <button type="button" class="tag" id="politics">Politics</button>
+            <button type="button" class="tag" id="sport">Sports</button>
+            <button type="button" class="tag" id="tech">Tech</button>
+
+        </div>
+
+        <div id="news-container"></div>
+
+        <button id="show-more-button" type="button">Show More</button>
+        <button id="show-less-button" type="button">Show Less</button>
+        
+    </main>
+
+    <dialog id="news-dialog">
+        <button id="close-dialog" type="button">Close</button>
+        <div id="dialog-content"></div>
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
